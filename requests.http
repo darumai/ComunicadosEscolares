@@ -1,0 +1,88 @@
+@baseUrl = http://localhost:3000
+@schoolId = 1
+@guardianId = 1
+
+### Healthcheck
+GET {{baseUrl}}/up
+
+### List announcements
+GET {{baseUrl}}/announcements
+X-School-Id: {{schoolId}}
+
+### Create whole school announcement
+POST {{baseUrl}}/announcements
+Content-Type: application/json
+X-School-Id: {{schoolId}}
+
+{
+  "announcement": {
+    "title": "Comunicado geral",
+    "content": "Aula suspensa amanha por manutencao.",
+    "attachment_url": "https://cdn.exemplo.com/aviso.pdf",
+    "target_type": "whole_school"
+  }
+}
+
+### Create classroom announcement
+POST {{baseUrl}}/announcements
+Content-Type: application/json
+X-School-Id: {{schoolId}}
+
+{
+  "announcement": {
+    "title": "Comunicado para turmas",
+    "content": "Avaliacoes da semana atualizadas.",
+    "target_type": "classrooms",
+    "classroom_ids": [1, 2]
+  }
+}
+
+### Create student announcement
+POST {{baseUrl}}/announcements
+Content-Type: application/json
+X-School-Id: {{schoolId}}
+
+{
+  "announcement": {
+    "title": "Comunicado individual",
+    "content": "Favor comparecer a coordenacao.",
+    "target_type": "students",
+    "student_ids": [1, 2, 3]
+  }
+}
+
+### Show announcement
+GET {{baseUrl}}/announcements/1
+X-School-Id: {{schoolId}}
+
+### Update announcement
+PATCH {{baseUrl}}/announcements/1
+Content-Type: application/json
+X-School-Id: {{schoolId}}
+
+{
+  "announcement": {
+    "title": "Comunicado atualizado",
+    "content": "Conteudo revisado"
+  }
+}
+
+### Send announcement (async fanout)
+POST {{baseUrl}}/announcements/1/send
+X-School-Id: {{schoolId}}
+
+### Announcement stats
+GET {{baseUrl}}/announcements/1/stats
+X-School-Id: {{schoolId}}
+
+### Delete announcement
+DELETE {{baseUrl}}/announcements/1
+X-School-Id: {{schoolId}}
+
+### Guardian inbox (deliveries)
+GET {{baseUrl}}/announcement_deliveries
+X-Guardian-Id: {{guardianId}}
+
+### Mark delivery as read
+PATCH {{baseUrl}}/announcement_deliveries/1/read
+X-Guardian-Id: {{guardianId}}

@@ -1,0 +1,16 @@
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/debug-1.11.1/ext/debug
+/usr/share/rvm/rubies/ruby-3.0.0/bin/ruby -I /usr/share/rvm/rubies/ruby-3.0.0/lib/ruby/3.0.0 -r ./siteconf20260316-49865-ck7wqs.rb extconf.rb
+creating Makefile
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" clean
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR="
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/debug-1.11.1/ext/debug
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260316-49865-cvv0rf/debug

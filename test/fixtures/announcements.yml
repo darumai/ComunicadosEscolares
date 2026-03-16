@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  school: one
+  title: MyString
+  content: MyText
+  attachment_url: MyString
+  status: 1
+  sent_at: 2026-03-16 09:47:06
+
+two:
+  school: two
+  title: MyString
+  content: MyText
+  attachment_url: MyString
+  status: 1
+  sent_at: 2026-03-16 09:47:06

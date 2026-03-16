@@ -1,0 +1,38 @@
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/io-console-0.8.2/ext/io/console
+/usr/share/rvm/rubies/ruby-3.0.0/bin/ruby -I /usr/share/rvm/rubies/ruby-3.0.0/lib/ruby/3.0.0 -r ./siteconf20260316-49865-tg6d2l.rb extconf.rb
+checking for rb_syserr_fail_str(0, Qnil)... yes
+checking for rb_interned_str_cstr()... yes
+checking for rb_io_path() in ruby/io.h... no
+checking for rb_io_descriptor() in ruby/io.h... no
+checking for rb_io_get_write_io() in ruby/io.h... yes
+checking for rb_io_closed_p() in ruby/io.h... no
+checking for rb_io_open_descriptor() in ruby/io.h... no
+checking for rb_ractor_local_storage_value_newkey()... yes
+checking for termios.h... yes
+checking for cfmakeraw() in termios.h... yes
+checking for sys/ioctl.h... yes
+checking for HAVE_RUBY_FIBER_SCHEDULER_H... no
+checking for rb_scheduler_timeout()... no
+checking for ttyname_r()... yes
+creating Makefile
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/io-console-0.8.2/ext/io/console
+make "DESTDIR=" clean
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/io-console-0.8.2/ext/io/console
+make "DESTDIR="
+compiling console.c
+console.c: In function ‘console_dev_get’:
+console.c:1647:12: warning: implicit declaration of function ‘rb_ractor_local_storage_value_lookup’; did you mean ‘rb_ractor_local_storage_value_newkey’? [-Wimplicit-function-declaration]
+ 1647 |     return rb_ractor_local_storage_value_lookup(key_console_dev, dev);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |            rb_ractor_local_storage_value_newkey
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-self-assign’ may have been intended to silence earlier diagnostics
+cc1: note: unrecognized command-line option ‘-Wno-parentheses-equality’ may have been intended to silence earlier diagnostics
+cc1: note: unrecognized command-line option ‘-Wno-constant-logical-operand’ may have been intended to silence earlier diagnostics
+linking shared-object io/console.so
+
+current directory: /home/dragonworker/ComunicadosEscolares/vendor/bundle/ruby/3.0.0/gems/io-console-0.8.2/ext/io/console
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 console.so ./.gem.20260316-49865-w7aqhl/io
